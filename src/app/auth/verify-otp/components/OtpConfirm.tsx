@@ -104,7 +104,7 @@ const OtpConfirm = () => {
                                 required: true,
                                 pattern: /^\d$/,
                             })}
-                            ref={(el) => (inputRefs.current[index] = el)}
+                            ref={(el) => { inputRefs.current[index] = el }}
                             onChange={(e) => handleChange(e.target.value, index)}
                             onKeyDown={(e) => handleKeyDown(e, index)}
                             className="w-12 h-12 border rounded text-center text-lg font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500"
